@@ -15,3 +15,7 @@ A modular Python-based Advanced Driver Assistance Systems (ADAS) prototype combi
 
 ```bash
 pip install opencv-python numpy ultralytics
+
+## Demo
+
+[Watch the ADAS Demo Video](demo.mp4)
