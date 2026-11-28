@@ -11,11 +11,12 @@ A modular Python-based Advanced Driver Assistance Systems (ADAS) prototype combi
 - **`collision_estimator.py`**: Selects the forward/target vehicle, computes per-vehicle proximity scores (`0.65 * height_ratio + 0.35 * width_ratio`), and assigns alert levels (`NONE`, `CAUTION`, `CRITICAL`).
 - **`hud_renderer.py`**: Renders the lane corridor, all detected vehicle boxes with proximity scores, highlighted target vehicle, telemetry overlay, and warning banners.
 
+## Demo
+
+[Watch the ADAS Demo Video](demo.mp4)
+
 ## Setup & Usage
 
 ```bash
 pip install opencv-python numpy ultralytics
 
-## Demo
-
-[Watch the ADAS Demo Video](demo.mp4)
